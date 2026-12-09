@@ -1,0 +1,19 @@
+{
+  "name": "秘密基地 · Load 的小手机",
+  "short_name": "秘密基地",
+  "description": "Load 的专属秘密基地与伴侣小手机，支持实时天气、位置感知、日语语音通话、桌面像素宠与离线安装。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111317",
+  "theme_color": "#111317",
+  "icons": [
+    {
+      "src": "/assets/sprites/chibi_load_pixel.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
